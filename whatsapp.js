@@ -128,7 +128,7 @@
       });
     }
 
-    if (!seen()) {
+    if (!seen() && !/^\/companies\//.test(location.pathname)) {
       setTimeout(function () { if (!seen()) pop.classList.add('is-open'); }, POPUP_DELAY_MS);
     }
   }

@@ -1,5 +1,26 @@
 [
   {
+    "slug": "gst-changes-1-december-2026-full-list",
+    "tag": "GST",
+    "date": "December 2026",
+    "title": "GST changes from 1 December 2026: automatic cancellation, new REG-16 and the new refund form",
+    "summary": "GST registration cancellation is now automatic if your returns are filed and dues paid, REG-16 asks for ITC reversal on stock, and refund applications move to a new RFD-01 format. All December changes in one place."
+  },
+  {
+    "slug": "gst-registration-cancellation-automatic-rule-20-1-december-2026",
+    "tag": "GST",
+    "date": "December 2026",
+    "title": "How to cancel GST registration from 1 December 2026: automatic cancellation under the new Rule 20",
+    "summary": "From 1 December 2026 the portal cancels your GST registration itself if every return is filed and every rupee is paid. The exact steps, the revised REG-16, what happens when something is pending, and GSTR-10 after it."
+  },
+  {
+    "slug": "gst-refund-rfd-01-new-format-1-december-2026",
+    "tag": "GST",
+    "date": "December 2026",
+    "title": "New GST refund form RFD-01 from 1 December 2026: what changed and what to do with pending drafts",
+    "summary": "Refund applications filed from 1 December 2026 use revised RFD-01 statements with HSN and tax-rate columns and statement-wise validation. Two new refund categories, what happens to drafts, and the timelines coming in 2027."
+  },
+  {
     "slug": "gold-silver-price-outlook-2027-bank-forecasts-india",
     "tag": "Gold & Silver",
     "date": "November 2026",

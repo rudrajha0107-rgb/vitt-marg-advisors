@@ -1291,7 +1291,7 @@ window.addEventListener('load', () => {
     doc.setTextColor(255, 255, 255); doc.setFont('helvetica', 'bold'); doc.setFontSize(20);
     doc.text('Vitt-Marg Advisors', M, 44);
     doc.setFont('helvetica', 'normal'); doc.setFontSize(10); doc.setTextColor(120, 190, 245);
-    doc.text('CMA-led Tax & Compliance Advisory  |  Income Tax Calculator', M, 62);
+    doc.text('Tax & Compliance Advisory  |  Income Tax Calculator', M, 62);
     doc.setTextColor(180, 190, 210);
     doc.text('AY 2026-27 (FY 2025-26)  |  +91 93156 39676', M, 77);
     y = 122;
